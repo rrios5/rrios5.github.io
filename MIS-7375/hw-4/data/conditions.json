@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hx_asthma",
+    "label": "Asthma"
+  },
+  {
+    "id": "hx_diabetes",
+    "label": "Diabetes"
+  },
+  {
+    "id": "hx_hypertension",
+    "label": "High blood pressure"
+  },
+  {
+    "id": "hx_heart_disease",
+    "label": "Heart disease"
+  },
+  {
+    "id": "hx_high_cholesterol",
+    "label": "High cholesterol"
+  },
+  {
+    "id": "hx_thyroid",
+    "label": "Thyroid disorder"
+  },
+  {
+    "id": "hx_cancer",
+    "label": "Cancer"
+  },
+  {
+    "id": "hx_none",
+    "label": "None of the above"
+  }
+]
