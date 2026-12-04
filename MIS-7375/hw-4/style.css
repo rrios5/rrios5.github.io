@@ -2,7 +2,7 @@
 Program name: Patient Registration Protocol Styling
 Author: Rogelio Rios
 Date created: 09/21/2026
-Date last edited: 12/01/2026
+Date last edited: 12/04/2026
 Version: 4.0
 Description: A simple patient registration form to register an account for them in our system. This contains the styling for the site.
 AI assistance: Parts of this homework were built with help from Claude (Anthropic's AI assistant),
@@ -402,12 +402,34 @@ main {
     color: #c8102e;
 }
 
+/* Page title: centered heading with a short subtitle under it */
+.page-title {
+    text-align: center;
+}
+
+.page-title h1 {
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    max-width: 640px;
+    margin: 0 auto 24px;
+    color: #54585a;
+    font-size: 18px;
+}
+
+/* Find Us section: center the heading, text, and map */
+.find-us {
+    text-align: center;
+}
+
 /* iFrame map */
 .map-frame {
     display: block;
     width: 100%;
     max-width: 720px;
     height: 300px;
+    margin: 0 auto;
     border: 1px solid #cccccc;
 }
 

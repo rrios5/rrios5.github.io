@@ -2,7 +2,7 @@
 Program name: Patient Registration Protocol
 Author: Rogelio Rios
 Date created: 09/21/2026
-Date last edited: 12/01/2026
+Date last edited: 12/04/2026
 Version: 4.0
 Description: Patient registration form for CougarAid Medical Center. HW3 added JavaScript checks and a VALIDATE
 button. HW4 adds: Fetch API (state list + health conditions read from data/*.json, and a ZIP code lookup from
@@ -58,7 +58,14 @@ used for code suggestions, debugging, layout/styling changes, and proof reading 
     </header>
 
     <main>
-        <h1>CougarAid Medical Center</h1>
+        <!-- Page title and subtitle, centered by .page-title in style.css -->
+        <div class="page-title">
+            <h1>CougarAid Medical Center</h1>
+            <p class="subtitle">
+                New Patient Registration: please share your contact details, insurance, and health history,
+                then create your patient portal account.
+            </p>
+        </div>
 
         <!-- Inactivity timeout warning (time-based event). startIdleTimer() in script.js shows it. -->
         <div id="timeout_modal" class="modal" hidden>
